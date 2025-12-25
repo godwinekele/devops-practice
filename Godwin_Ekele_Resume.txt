@@ -1,0 +1,107 @@
+EKELE GODWIN AYEGBA
+Email: godwinekele19@gmail.com
+Phone: +234 707 809 6193
+LinkedIn: www.linkedin.com/in/godwin-ekele
+GitHub: github.com/godwinekele 
+
+SUMMARY
+Junior DevOps & Kafka Engineer with hands-on experience building CI/CD pipelines,
+containerized applications, and cloud-based infrastructure. Skilled in Docker, Kubernetes,
+Jenkins, Terraform, Ansible, and Kafka. Actively seeking entry-level opportunities to
+deliver scalable, secure, and automated solutions.
+
+SKILLS
+- Docker, Kubernetes, Jenkins, CI/CD
+- Kafka
+- AWS, Azure, GCP
+- Terraform, Ansible
+- Linux, Bash/Shell Scripting
+- python, JavaScript 
+- Groovy, YAML 
+- Apache Kafka, Event-Driven Systems
+- Git, GitHub
+- Prometheus, Grafana, New Relic
+
+EXPERIENCE
+Junior DevOps & Kafka Engineer
+Self-Employed / Independent Projects / Oxdit
+February, 2025 – Present
+
+- Built CI/CD pipelines using Jenkins and GitHub for real-world projects
+- Containerized applications with Docker and deployed them on Kubernetes clusters
+- Managed Kafka clusters ensuring high availability and reliable data streaming
+- Automated infrastructure using Terraform and Ansible
+- Monitored systems using Prometheus and Grafana dashboards
+- Documented workflows and processes to support knowledge sharing
+
+PROJECT EXPERIENCE
+
+End-to-End DevOps CI/CD Pipeline (GitHub → Jenkins → SonarQube → Nexus → Docker → Kubernetes)
+Role: DevOps Engineer
+- Designed and implemented a complete CI/CD pipeline starting from source code hosted on GitHub.
+- Configured Jenkins to automate builds, testing, and deployments using declarative pipelines.
+- Integrated SonarQube for static code analysis and quality gates to enforce code standards.
+- Published versioned build artifacts to Nexus Repository Manager.
+- Containerized applications using Docker, following best practices for image optimization.
+- Deployed containerized workloads to Kubernetes, managing pods, services, namespaces, and ingress.
+- Documented the entire workflow for reproducibility and team collaboration.
+
+Kubernetes Cluster Operations & Troubleshooting
+Role: DevOps Engineer
+- Managed Kubernetes resources using kubectl, including pods, services, deployments, and namespaces.
+- Deployed ingress controllers and handled networking configurations.
+- Diagnosed and resolved cluster connectivity and TLS-related issues.
+- Applied YAML manifests and validated cluster state across system namespaces.
+
+Docker & Container Lifecycle Management
+Role: DevOps Engineer
+- Built, tagged, and pushed Docker images for application deployments.
+- Managed container cleanup and disk space optimization.
+- Ran and debugged containers locally and in orchestrated environments.
+- Integrated Docker workflows into CI/CD pipelines.
+
+Apache Kafka – Fundamentals & Practical Exposure
+Role: DevOps / Platform Engineer (Foundational)
+- Installed and configured Kafka locally for learning and experimentation.
+- Understood broker architecture, topics, producers, and consumers.
+- Explored Kafka use cases in distributed systems and event-driven architectures.
+
+PROFESSIONAL EXPERIENCE
+Independent DevOps Projects & Labs
+Self-Directed | Remote
+
+- Built production-style DevOps pipelines mirroring real-world engineering environments.
+- Focused on automation, reproducibility, and clean documentation.
+- Practiced troubleshooting across CI/CD, containers, and Kubernetes layers.
+
+EDUCATION
+Bachelor of Science in Computer Science
+Ahmadu Bello University Zaria, 2022
+Relevant Courses: Cloud Computing, Linux, Networking, Software Engineering
+
+CERTIFICATIONS
+- AWS Certified DevOps Engineer – Professional
+- Docker Certified Associate (DCA)
+- Certified Kubernetes Administrator (CKA)
+- DevOps Institute: Foundation / Practitioner
+
+ LEARNING (In Progress / Completed)
+- DevOps Engineering (Hands-on Practice)
+- Kubernetes Fundamentals (Self-Study)
+- Cloud Computing Foundations
+
+ADDITIONAL INFORMATION
+- Strong documentation skills (README creation for GitHub projects)
+- Comfortable working with distributed teams and remote collaboration tools
+- Actively learning and improving through real-world DevOps scenarios
+
+Availability
+ Open to remote, hybrid, or on-site opportunities
+
+NOTICE PERIOD
+Immediate
+
+PROJECTS
+- CI/CD Pipeline Project: Jenkins + GitHub Actions + Docker
+- Kubernetes Cluster Deployment: Deployed containerized apps
+- Kafka Event Streaming Project: Produced and consumed messages reliably

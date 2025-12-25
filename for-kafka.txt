@@ -1,0 +1,102 @@
+Apache Kafka Local Setup (KRaft Mode) – Windows 11
+Overview
+
+This repository documents the setup of a single-node Apache Kafka broker running locally on Windows 11 using KRaft mode (no ZooKeeper).
+The setup is intended for DevOps / Platform Engineering learning and operations familiarity.
+
+Environment
+
+OS: Windows 11 Pro
+
+Java: OpenJDK 17 (Temurin)
+
+Kafka: 4.1.1
+
+Mode: KRaft (standalone controller + broker)
+
+Shell: Windows PowerShell
+
+Prerequisites
+
+Java 17 installed and available in PATH
+
+java -version
+
+Installation & Setup
+1. Download Kafka
+
+Download the Kafka binary:
+
+kafka_2.13-4.1.1.tgz
+
+2. Extract Kafka
+
+Extract the archive to:
+
+C:\kafka\kafka_2.13-4.1.1
+
+3. Navigate to Kafka Directory
+cd C:\kafka\kafka_2.13-4.1.1
+
+4. Initialize KRaft Storage
+
+Format the metadata log for single-node (standalone) mode:
+
+.\bin\windows\kafka-storage.bat format --standalone -t random-uuid -c .\config\server.properties
+
+5. Start Kafka Broker
+.\bin\windows\kafka-server-start.bat .\config\server.properties
+
+
+Kafka will start and listen on:
+
+localhost:9092
+
+6. Verify Kafka Is Running
+
+Open a new PowerShell window and run:
+
+.\bin\windows\kafka-topics.bat --list --bootstrap-server localhost:9092
+
+
+If no error is returned, Kafka is running correctly.
+
+Notes
+
+Kafka 4.x runs without ZooKeeper
+
+Log4j deprecation warnings are expected and non-blocking
+
+PowerShell is recommended over VS Code terminal on Windows
+
+This setup reflects Kafka operations, not application development
+
+Role Context
+
+This setup aligns with DevOps / Platform Engineer responsibilities, including:
+
+Kafka broker initialization
+
+Storage formatting
+
+Service startup
+
+Basic operational validation
+
+Next Steps
+
+Create topics and test producers/consumers
+
+Run Kafka using Docker
+
+Deploy Kafka on Kubernetes
+
+Use managed Kafka (Aiven, AWS MSK)
+
+If you want, I can now:
+
+Add topic creation examples
+
+Extend this to Docker/Kubernetes
+
+Rewrite it for a portfolio project

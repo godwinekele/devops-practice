@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  leap-initiative:
+    image: docker.io/ekelejay/leap-initiative:latest
+    container_name: leap-initiative
+    ports:
+      - "3000:3000"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped

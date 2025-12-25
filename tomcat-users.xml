@@ -1,0 +1,6 @@
+<tomcat-users>
+  <role rolename="manager-gui"/>
+  <role rolename="admin-gui"/>
+  <user username="admin" password="admin123" roles="manager-gui,admin-gui"/>
+</tomcat-users>
+

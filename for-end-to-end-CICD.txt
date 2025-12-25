@@ -1,0 +1,112 @@
+End-to-End DevOps CI/CD Pipeline
+
+GitHub → Jenkins → SonarQube → Nexus → Tomcat → Docker → Kubernetes
+
+Overview
+
+This project demonstrates a complete DevOps CI/CD pipeline, covering source control, continuous integration, code quality analysis, artifact management, containerization, and Kubernetes deployment.
+
+The focus is on DevOps operations and automation, not application development.
+
+Toolchain
+
+GitHub – Source code management
+
+Jenkins – CI/CD orchestration
+
+SonarQube – Static code analysis & quality gates
+
+Nexus Repository – Artifact storage
+
+Tomcat – Application runtime (WAR deployment)
+
+Docker – Containerization
+
+Kubernetes – Container orchestration
+
+Pipeline Flow
+
+Developer pushes code to GitHub
+
+Jenkins pipeline is triggered
+
+Code is analyzed by SonarQube
+
+Build artifact is published to Nexus
+
+Application is deployed to Tomcat
+
+Application is containerized with Docker
+
+Container is deployed to Kubernetes
+
+Architecture
+GitHub
+   ↓
+Jenkins
+   ↓
+SonarQube (Code Quality)
+   ↓
+Nexus (Artifacts)
+   ↓
+Tomcat (WAR Deployment)
+   ↓
+Docker (Container Image)
+   ↓
+Kubernetes (Deployment & Service)
+
+Jenkins Pipeline Stages
+
+Checkout source code from GitHub
+
+Build application
+
+Run SonarQube analysis
+
+Enforce quality gate
+
+Publish artifact to Nexus
+
+Deploy WAR to Tomcat
+
+Build Docker image
+
+Push Docker image
+
+Deploy to Kubernetes
+
+Key DevOps Responsibilities Demonstrated
+
+CI/CD pipeline automation
+
+Quality gate enforcement
+
+Artifact versioning and storage
+
+Application deployment automation
+
+Container build and lifecycle management
+
+Kubernetes deployment and service exposure
+
+Troubleshooting pipeline and runtime issues
+
+What This Project Shows
+
+Practical DevOps tooling integration
+
+End-to-end delivery pipeline
+
+Infrastructure and platform ownership
+
+Real-world DevOps workflow used in production environments
+
+Intended Role Alignment
+
+DevOps Engineer
+
+Platform Engineer
+
+Junior Cloud / Infrastructure Engineer
+
+This project reflects hands-on operational DevOps experience, not application development.
